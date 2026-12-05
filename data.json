@@ -1,7 +1,7 @@
 {
   "athlete": {
     "name": "Mattia Bonetti",
-    "total_activities": 578
+    "total_activities": 584
   },
   "goals": [
     {
@@ -22,71 +22,65 @@
       "partner": "Vittoria"
     }
   ],
-  "last_sync": "2026-11-28 15:00",
+  "last_sync": "2026-12-05 15:16",
   "stats": {
     "7d": {
-      "total_km": 8.0,
-      "run_sessions": 2,
-      "all_sessions": 3,
-      "avg_pace": 218,
-      "avg_hr": 112,
-      "total_elevation": 43,
-      "best_pace": 386,
-      "longest_run": 8.0,
+      "total_km": 34.6,
+      "run_sessions": 4,
+      "all_sessions": 6,
+      "avg_pace": 348,
+      "avg_hr": 133,
+      "total_elevation": 97,
+      "best_pace": 330,
+      "longest_run": 11.2,
       "days": 7
     },
     "30d": {
-      "total_km": 79.2,
-      "run_sessions": 10,
-      "all_sessions": 23,
-      "avg_pace": 321,
-      "avg_hr": 134,
-      "total_elevation": 437,
-      "best_pace": 319,
-      "longest_run": 14.1,
+      "total_km": 68.1,
+      "run_sessions": 9,
+      "all_sessions": 22,
+      "avg_pace": 324,
+      "avg_hr": 130,
+      "total_elevation": 303,
+      "best_pace": 330,
+      "longest_run": 11.2,
       "days": 30
     },
     "90d": {
-      "total_km": 268.9,
+      "total_km": 260.6,
       "run_sessions": 32,
-      "all_sessions": 55,
-      "avg_pace": 345,
-      "avg_hr": 142,
-      "total_elevation": 1705,
+      "all_sessions": 54,
+      "avg_pace": 346,
+      "avg_hr": 141,
+      "total_elevation": 1512,
       "best_pace": 319,
       "longest_run": 14.1,
       "days": 90
     },
     "365d": {
-      "total_km": 1433.2,
-      "run_sessions": 166,
-      "all_sessions": 290,
+      "total_km": 1443.9,
+      "run_sessions": 167,
+      "all_sessions": 293,
       "avg_pace": 360,
       "avg_hr": 142,
-      "total_elevation": 28421,
+      "total_elevation": 28434,
       "best_pace": 310,
       "longest_run": 21.1,
       "days": 365
     },
     "all": {
-      "total_km": 2684.3,
-      "run_sessions": 354,
-      "all_sessions": 578,
+      "total_km": 2718.9,
+      "run_sessions": 358,
+      "all_sessions": 584,
       "avg_pace": 358,
-      "avg_hr": 143,
-      "total_elevation": 34652,
+      "avg_hr": 142,
+      "total_elevation": 34749,
       "best_pace": 291,
       "longest_run": 21.1,
-      "days": 578
+      "days": 584
     }
   },
   "weekly_volume": [
-    {
-      "week": "2025-W48",
-      "label": "24 Nov",
-      "km": 38.0,
-      "sessions": 6
-    },
     {
       "week": "2025-W49",
       "label": "1 Dic",
@@ -392,15 +386,15 @@
       "label": "23 Nov",
       "km": 8.0,
       "sessions": 2
+    },
+    {
+      "week": "2026-W49",
+      "label": "30 Nov",
+      "km": 34.6,
+      "sessions": 4
     }
   ],
   "monthly_volume": [
-    {
-      "month": "2022-10",
-      "label": "Ott '22",
-      "km": 26.9,
-      "sessions": 4
-    },
     {
       "month": "2022-11",
       "label": "Nov '22",
@@ -536,56 +530,44 @@
     {
       "month": "2026-11",
       "label": "Nov '26",
-      "km": 54.5,
-      "sessions": 8
+      "km": 62.8,
+      "sessions": 9
+    },
+    {
+      "month": "2026-12",
+      "label": "Dic '26",
+      "km": 26.3,
+      "sessions": 3
     }
   ],
   "pace_trend": {
     "7d": [
       {
-        "date": "2026-11-24",
-        "pace_sec": 51,
-        "hr": 67,
-        "km": 0.0
+        "date": "2026-11-30",
+        "pace_sec": 342,
+        "hr": 160,
+        "km": 8.3
       },
       {
-        "date": "2026-11-24",
-        "pace_sec": 386,
+        "date": "2026-12-01",
+        "pace_sec": 330,
+        "hr": 136,
+        "km": 8.1
+      },
+      {
+        "date": "2026-12-03",
+        "pace_sec": 330,
+        "hr": 152,
+        "km": 7.0
+      },
+      {
+        "date": "2026-12-05",
+        "pace_sec": 389,
         "hr": 146,
-        "km": 8.0
+        "km": 11.2
       }
     ],
     "30d": [
-      {
-        "date": "2026-10-30",
-        "pace_sec": 347,
-        "hr": null,
-        "km": 14.1
-      },
-      {
-        "date": "2026-10-31",
-        "pace_sec": 360,
-        "hr": 156,
-        "km": 10.6
-      },
-      {
-        "date": "2026-11-02",
-        "pace_sec": 319,
-        "hr": 144,
-        "km": 7.0
-      },
-      {
-        "date": "2026-11-03",
-        "pace_sec": 334,
-        "hr": 149,
-        "km": 7.0
-      },
-      {
-        "date": "2026-11-04",
-        "pace_sec": 328,
-        "hr": 154,
-        "km": 7.0
-      },
       {
         "date": "2026-11-14",
         "pace_sec": 355,
@@ -615,33 +597,33 @@
         "pace_sec": 386,
         "hr": 146,
         "km": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "pace_sec": 342,
+        "hr": 160,
+        "km": 8.3
+      },
+      {
+        "date": "2026-12-01",
+        "pace_sec": 330,
+        "hr": 136,
+        "km": 8.1
+      },
+      {
+        "date": "2026-12-03",
+        "pace_sec": 330,
+        "hr": 152,
+        "km": 7.0
+      },
+      {
+        "date": "2026-12-05",
+        "pace_sec": 389,
+        "hr": 146,
+        "km": 11.2
       }
     ],
     "90d": [
-      {
-        "date": "2026-08-31",
-        "pace_sec": 327,
-        "hr": 162,
-        "km": 7.3
-      },
-      {
-        "date": "2026-09-01",
-        "pace_sec": 358,
-        "hr": 153,
-        "km": 12.0
-      },
-      {
-        "date": "2026-09-03",
-        "pace_sec": 330,
-        "hr": 160,
-        "km": 11.5
-      },
-      {
-        "date": "2026-09-04",
-        "pace_sec": 361,
-        "hr": 153,
-        "km": 12.0
-      },
       {
         "date": "2026-09-09",
         "pace_sec": 384,
@@ -809,27 +791,33 @@
         "pace_sec": 386,
         "hr": 146,
         "km": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "pace_sec": 342,
+        "hr": 160,
+        "km": 8.3
+      },
+      {
+        "date": "2026-12-01",
+        "pace_sec": 330,
+        "hr": 136,
+        "km": 8.1
+      },
+      {
+        "date": "2026-12-03",
+        "pace_sec": 330,
+        "hr": 152,
+        "km": 7.0
+      },
+      {
+        "date": "2026-12-05",
+        "pace_sec": 389,
+        "hr": 146,
+        "km": 11.2
       }
     ],
     "365d": [
-      {
-        "date": "2025-12-02",
-        "pace_sec": 320,
-        "hr": 154,
-        "km": 7.8
-      },
-      {
-        "date": "2025-12-03",
-        "pace_sec": 325,
-        "hr": 146,
-        "km": 7.8
-      },
-      {
-        "date": "2025-12-04",
-        "pace_sec": 354,
-        "hr": 150,
-        "km": 8.3
-      },
       {
         "date": "2025-12-09",
         "pace_sec": 347,
@@ -1807,6 +1795,30 @@
         "pace_sec": 386,
         "hr": 146,
         "km": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "pace_sec": 342,
+        "hr": 160,
+        "km": 8.3
+      },
+      {
+        "date": "2026-12-01",
+        "pace_sec": 330,
+        "hr": 136,
+        "km": 8.1
+      },
+      {
+        "date": "2026-12-03",
+        "pace_sec": 330,
+        "hr": 152,
+        "km": 7.0
+      },
+      {
+        "date": "2026-12-05",
+        "pace_sec": 389,
+        "hr": 146,
+        "km": 11.2
       }
     ],
     "all": [
@@ -3933,14 +3945,38 @@
         "pace_sec": 386,
         "hr": 146,
         "km": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "pace_sec": 342,
+        "hr": 160,
+        "km": 8.3
+      },
+      {
+        "date": "2026-12-01",
+        "pace_sec": 330,
+        "hr": 136,
+        "km": 8.1
+      },
+      {
+        "date": "2026-12-03",
+        "pace_sec": 330,
+        "hr": 152,
+        "km": 7.0
+      },
+      {
+        "date": "2026-12-05",
+        "pace_sec": 389,
+        "hr": 146,
+        "km": 11.2
       }
     ]
   },
   "hr_zones": {
     "7d": {
-      "z1": 50,
-      "z2": 0,
-      "z3": 50,
+      "z1": 0,
+      "z2": 25,
+      "z3": 75,
       "z4": 0,
       "z5": 0
     },
@@ -3953,9 +3989,9 @@
     },
     "90d": {
       "z1": 3,
-      "z2": 7,
+      "z2": 10,
       "z3": 69,
-      "z4": 21,
+      "z4": 17,
       "z5": 0
     },
     "365d": {
@@ -3969,54 +4005,60 @@
       "z1": 1,
       "z2": 10,
       "z3": 70,
-      "z4": 18,
+      "z4": 17,
       "z5": 1
     }
   },
   "stats_by_type": {
     "7d": {
       "Run": {
-        "sessions": 2,
-        "total_km": 8.0,
-        "total_time_min": 52,
-        "total_elevation": 43
+        "sessions": 4,
+        "total_km": 34.6,
+        "total_time_min": 203,
+        "total_elevation": 97
       },
-      "Workout": {
+      "Yoga": {
         "sessions": 1,
         "total_km": 0.0,
-        "total_time_min": 138,
+        "total_time_min": 63,
+        "total_elevation": 0
+      },
+      "WeightTraining": {
+        "sessions": 1,
+        "total_km": 0.0,
+        "total_time_min": 80,
         "total_elevation": 0
       }
     },
     "30d": {
       "Run": {
-        "sessions": 10,
-        "total_km": 79.2,
-        "total_time_min": 464,
-        "total_elevation": 390
+        "sessions": 9,
+        "total_km": 68.1,
+        "total_time_min": 407,
+        "total_elevation": 256
       },
       "WeightTraining": {
-        "sessions": 6,
+        "sessions": 7,
         "total_km": 0.0,
-        "total_time_min": 347,
+        "total_time_min": 426,
+        "total_elevation": 0
+      },
+      "Yoga": {
+        "sessions": 2,
+        "total_km": 0.0,
+        "total_time_min": 81,
         "total_elevation": 0
       },
       "Workout": {
-        "sessions": 4,
+        "sessions": 2,
         "total_km": 0.0,
-        "total_time_min": 181,
+        "total_time_min": 149,
         "total_elevation": 0
       },
       "Rowing": {
         "sessions": 1,
         "total_km": 0.0,
         "total_time_min": 46,
-        "total_elevation": 0
-      },
-      "Yoga": {
-        "sessions": 1,
-        "total_km": 0.0,
-        "total_time_min": 19,
         "total_elevation": 0
       },
       "Walk": {
@@ -4029,32 +4071,26 @@
     "90d": {
       "Run": {
         "sessions": 32,
-        "total_km": 268.9,
-        "total_time_min": 1587,
-        "total_elevation": 1626
+        "total_km": 260.6,
+        "total_time_min": 1543,
+        "total_elevation": 1464
       },
       "Workout": {
-        "sessions": 12,
-        "total_km": 0.5,
-        "total_time_min": 350,
+        "sessions": 10,
+        "total_km": 0.1,
+        "total_time_min": 307,
         "total_elevation": 0
       },
       "WeightTraining": {
-        "sessions": 6,
+        "sessions": 7,
         "total_km": 0.0,
-        "total_time_min": 347,
+        "total_time_min": 426,
         "total_elevation": 0
       },
-      "Walk": {
-        "sessions": 2,
-        "total_km": 5.8,
-        "total_time_min": 74,
-        "total_elevation": 78
-      },
       "Yoga": {
-        "sessions": 2,
+        "sessions": 3,
         "total_km": 0.0,
-        "total_time_min": 44,
+        "total_time_min": 106,
         "total_elevation": 0
       },
       "Rowing": {
@@ -4062,14 +4098,20 @@
         "total_km": 0.0,
         "total_time_min": 46,
         "total_elevation": 0
+      },
+      "Walk": {
+        "sessions": 1,
+        "total_km": 3.0,
+        "total_time_min": 31,
+        "total_elevation": 47
       }
     },
     "365d": {
       "Run": {
-        "sessions": 166,
-        "total_km": 1433.2,
-        "total_time_min": 8623,
-        "total_elevation": 10442
+        "sessions": 167,
+        "total_km": 1443.9,
+        "total_time_min": 8693,
+        "total_elevation": 10457
       },
       "Workout": {
         "sessions": 63,
@@ -4078,9 +4120,9 @@
         "total_elevation": 0
       },
       "WeightTraining": {
-        "sessions": 18,
+        "sessions": 19,
         "total_km": 0.0,
-        "total_time_min": 970,
+        "total_time_min": 1050,
         "total_elevation": 0
       },
       "Walk": {
@@ -4126,9 +4168,9 @@
         "total_elevation": 90
       },
       "Yoga": {
-        "sessions": 2,
+        "sessions": 3,
         "total_km": 0.0,
-        "total_time_min": 44,
+        "total_time_min": 106,
         "total_elevation": 0
       },
       "Rowing": {
@@ -4140,10 +4182,10 @@
     },
     "all": {
       "Run": {
-        "sessions": 354,
-        "total_km": 2684.3,
-        "total_time_min": 16043,
-        "total_elevation": 14508
+        "sessions": 358,
+        "total_km": 2718.9,
+        "total_time_min": 16246,
+        "total_elevation": 14605
       },
       "Workout": {
         "sessions": 101,
@@ -4158,9 +4200,9 @@
         "total_elevation": 1374
       },
       "WeightTraining": {
-        "sessions": 26,
+        "sessions": 27,
         "total_km": 0.0,
-        "total_time_min": 1561,
+        "total_time_min": 1640,
         "total_elevation": 0
       },
       "Ride": {
@@ -4200,9 +4242,9 @@
         "total_elevation": 14765
       },
       "Yoga": {
-        "sessions": 2,
+        "sessions": 3,
         "total_km": 0.0,
-        "total_time_min": 44,
+        "total_time_min": 106,
         "total_elevation": 0
       },
       "Rowing": {
@@ -4214,6 +4256,90 @@
     }
   },
   "recent_activities": [
+    {
+      "date": "2026-12-05",
+      "datetime": "2026-12-05T11:33",
+      "type": "Run",
+      "name": "Corsa dell'ora di pranzo",
+      "distance_km": 11.16,
+      "duration_sec": 4340,
+      "pace": "6:29/km",
+      "pace_sec": 389,
+      "hr_avg": 146,
+      "hr_max": 160,
+      "elevation": 29,
+      "suffer_score": 103.0
+    },
+    {
+      "date": "2026-12-04",
+      "datetime": "2026-12-04T09:27",
+      "type": "WeightTraining",
+      "name": "Allenamento con i pesi mattutino",
+      "distance_km": 0.0,
+      "duration_sec": 4790,
+      "pace": null,
+      "pace_sec": null,
+      "hr_avg": 114,
+      "hr_max": 167,
+      "elevation": 0,
+      "suffer_score": 27.0
+    },
+    {
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T18:37",
+      "type": "Yoga",
+      "name": "Sessione di yoga serale",
+      "distance_km": 0.0,
+      "duration_sec": 3758,
+      "pace": null,
+      "pace_sec": null,
+      "hr_avg": 87,
+      "hr_max": 127,
+      "elevation": 0,
+      "suffer_score": 7.0
+    },
+    {
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T13:22",
+      "type": "Run",
+      "name": "Corsa pomeridiana",
+      "distance_km": 7.04,
+      "duration_sec": 2324,
+      "pace": "5:30/km",
+      "pace_sec": 330,
+      "hr_avg": 152,
+      "hr_max": 156,
+      "elevation": 11,
+      "suffer_score": 72.0
+    },
+    {
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T17:53",
+      "type": "Run",
+      "name": "Corsa pomeridiana",
+      "distance_km": 8.12,
+      "duration_sec": 2677,
+      "pace": "5:30/km",
+      "pace_sec": 330,
+      "hr_avg": 136,
+      "hr_max": 174,
+      "elevation": 15,
+      "suffer_score": 69.0
+    },
+    {
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T13:23",
+      "type": "Run",
+      "name": "Corsa pomeridiana",
+      "distance_km": 8.28,
+      "duration_sec": 2832,
+      "pace": "5:42/km",
+      "pace_sec": 342,
+      "hr_avg": 160,
+      "hr_max": 177,
+      "elevation": 42,
+      "suffer_score": 131.0
+    },
     {
       "date": "2026-11-24",
       "datetime": "2026-11-24T17:50",
@@ -6929,193 +7055,169 @@
       "hr_max": 180,
       "elevation": 6,
       "suffer_score": 17.0
-    },
-    {
-      "date": "2026-03-31",
-      "datetime": "2026-03-31T13:46",
-      "type": "Workout",
-      "name": "Afternoon Workout",
-      "distance_km": 0.0,
-      "duration_sec": 907,
-      "pace": null,
-      "pace_sec": null,
-      "hr_avg": 153,
-      "hr_max": 178,
-      "elevation": 0,
-      "suffer_score": 29.0
-    },
-    {
-      "date": "2026-03-31",
-      "datetime": "2026-03-31T13:05",
-      "type": "Run",
-      "name": "Afternoon Run",
-      "distance_km": 7.04,
-      "duration_sec": 2391,
-      "pace": "5:40/km",
-      "pace_sec": 340,
-      "hr_avg": 157,
-      "hr_max": 175,
-      "elevation": 72,
-      "suffer_score": 84.0
-    },
-    {
-      "date": "2026-03-30",
-      "datetime": "2026-03-30T13:11",
-      "type": "Run",
-      "name": "Ripetitas",
-      "distance_km": 8.32,
-      "duration_sec": 2651,
-      "pace": "5:18/km",
-      "pace_sec": 318,
-      "hr_avg": 172,
-      "hr_max": null,
-      "elevation": 79,
-      "suffer_score": 146.0
-    },
-    {
-      "date": "2026-03-29",
-      "datetime": "2026-03-29T12:00",
-      "type": "Ride",
-      "name": "Meritandoci il pranzo",
-      "distance_km": 33.17,
-      "duration_sec": 8727,
-      "pace": null,
-      "pace_sec": null,
-      "hr_avg": 100,
-      "hr_max": 142,
-      "elevation": 891,
-      "suffer_score": 24.0
-    },
-    {
-      "date": "2026-03-27",
-      "datetime": "2026-03-27T14:09",
-      "type": "Workout",
-      "name": "Afternoon Workout",
-      "distance_km": 0.0,
-      "duration_sec": 1053,
-      "pace": null,
-      "pace_sec": null,
-      "hr_avg": 152,
-      "hr_max": 173,
-      "elevation": 0,
-      "suffer_score": 29.0
-    },
-    {
-      "date": "2026-03-27",
-      "datetime": "2026-03-27T13:16",
-      "type": "Run",
-      "name": "Afternoon Run",
-      "distance_km": 8.04,
-      "duration_sec": 2619,
-      "pace": "5:26/km",
-      "pace_sec": 326,
-      "hr_avg": 175,
-      "hr_max": 197,
-      "elevation": 77,
-      "suffer_score": 163.0
     }
   ],
   "current_week": [
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "day": "Lun",
-      "day_num": 23,
-      "month": "Nov",
-      "is_today": false,
-      "is_past": true,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
-    },
-    {
-      "date": "2026-11-24",
-      "day": "Mar",
-      "day_num": 24,
+      "day_num": 30,
       "month": "Nov",
       "is_today": false,
       "is_past": true,
       "activities": [
         {
-          "date": "2026-11-24",
-          "datetime": "2026-11-24T17:48",
+          "date": "2026-11-30",
+          "datetime": "2026-11-30T13:23",
           "type": "Run",
           "name": "Corsa pomeridiana",
-          "distance_km": 0.02,
-          "duration_sec": 1,
-          "pace": "0:51/km",
-          "pace_sec": 51,
-          "hr_avg": 67,
-          "hr_max": 87,
-          "elevation": 0,
-          "suffer_score": 0.0
-        },
-        {
-          "date": "2026-11-24",
-          "datetime": "2026-11-24T17:50",
-          "type": "Run",
-          "name": "Corsa pomeridiana",
-          "distance_km": 8.02,
-          "duration_sec": 3098,
-          "pace": "6:26/km",
-          "pace_sec": 386,
-          "hr_avg": 146,
-          "hr_max": 160,
-          "elevation": 43,
-          "suffer_score": 76.0
+          "distance_km": 8.28,
+          "duration_sec": 2832,
+          "pace": "5:42/km",
+          "pace_sec": 342,
+          "hr_avg": 160,
+          "hr_max": 177,
+          "elevation": 42,
+          "suffer_score": 131.0
         }
       ],
-      "total_km": 8.0,
+      "total_km": 8.3,
+      "session_count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "day": "Mar",
+      "day_num": 1,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": true,
+      "activities": [
+        {
+          "date": "2026-12-01",
+          "datetime": "2026-12-01T17:53",
+          "type": "Run",
+          "name": "Corsa pomeridiana",
+          "distance_km": 8.12,
+          "duration_sec": 2677,
+          "pace": "5:30/km",
+          "pace_sec": 330,
+          "hr_avg": 136,
+          "hr_max": 174,
+          "elevation": 15,
+          "suffer_score": 69.0
+        }
+      ],
+      "total_km": 8.1,
+      "session_count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "day": "Mer",
+      "day_num": 2,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": true,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "day": "Gio",
+      "day_num": 3,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": true,
+      "activities": [
+        {
+          "date": "2026-12-03",
+          "datetime": "2026-12-03T13:22",
+          "type": "Run",
+          "name": "Corsa pomeridiana",
+          "distance_km": 7.04,
+          "duration_sec": 2324,
+          "pace": "5:30/km",
+          "pace_sec": 330,
+          "hr_avg": 152,
+          "hr_max": 156,
+          "elevation": 11,
+          "suffer_score": 72.0
+        },
+        {
+          "date": "2026-12-03",
+          "datetime": "2026-12-03T18:37",
+          "type": "Yoga",
+          "name": "Sessione di yoga serale",
+          "distance_km": 0.0,
+          "duration_sec": 3758,
+          "pace": null,
+          "pace_sec": null,
+          "hr_avg": 87,
+          "hr_max": 127,
+          "elevation": 0,
+          "suffer_score": 7.0
+        }
+      ],
+      "total_km": 7.0,
       "session_count": 2
     },
     {
-      "date": "2026-11-25",
-      "day": "Mer",
-      "day_num": 25,
-      "month": "Nov",
-      "is_today": false,
-      "is_past": true,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "day": "Gio",
-      "day_num": 26,
-      "month": "Nov",
-      "is_today": false,
-      "is_past": true,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
-    },
-    {
-      "date": "2026-11-27",
+      "date": "2026-12-04",
       "day": "Ven",
-      "day_num": 27,
-      "month": "Nov",
+      "day_num": 4,
+      "month": "Dic",
       "is_today": false,
       "is_past": true,
-      "activities": [],
+      "activities": [
+        {
+          "date": "2026-12-04",
+          "datetime": "2026-12-04T09:27",
+          "type": "WeightTraining",
+          "name": "Allenamento con i pesi mattutino",
+          "distance_km": 0.0,
+          "duration_sec": 4790,
+          "pace": null,
+          "pace_sec": null,
+          "hr_avg": 114,
+          "hr_max": 167,
+          "elevation": 0,
+          "suffer_score": 27.0
+        }
+      ],
       "total_km": 0,
-      "session_count": 0
+      "session_count": 1
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "day": "Sab",
-      "day_num": 28,
-      "month": "Nov",
+      "day_num": 5,
+      "month": "Dic",
       "is_today": true,
       "is_past": false,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
+      "activities": [
+        {
+          "date": "2026-12-05",
+          "datetime": "2026-12-05T11:33",
+          "type": "Run",
+          "name": "Corsa dell'ora di pranzo",
+          "distance_km": 11.16,
+          "duration_sec": 4340,
+          "pace": "6:29/km",
+          "pace_sec": 389,
+          "hr_avg": 146,
+          "hr_max": 160,
+          "elevation": 29,
+          "suffer_score": 103.0
+        }
+      ],
+      "total_km": 11.2,
+      "session_count": 1
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "day": "Dom",
-      "day_num": 29,
-      "month": "Nov",
+      "day_num": 6,
+      "month": "Dic",
       "is_today": false,
       "is_past": false,
       "activities": [],
@@ -7123,37 +7225,25 @@
       "session_count": 0
     }
   ],
-  "health": {
-    "today": {},
-    "daily": [],
-    "summary_7d": {
-      "resting_hr_avg": null,
-      "resting_hr_min": null,
-      "sleep_avg_h": null,
-      "spo2_avg": null,
-      "weight_latest_kg": null,
-      "vo2max_latest": null
-    },
-    "recovery_score": 100
-  },
+  "health": {},
   "hyrox_predictor": {
-    "estimated_time_sec": 4983,
-    "estimated_time": "1:23:03",
+    "estimated_time_sec": 5035,
+    "estimated_time": "1:23:55",
     "target_time": "1:10:00",
     "target_time_sec": 4200,
-    "gap_sec": 783,
-    "gap_formatted": "13:03",
+    "gap_sec": 835,
+    "gap_formatted": "13:55",
     "gap_sign": "+",
-    "progress_to_target_pct": 13,
+    "progress_to_target_pct": 7,
     "inputs": {
       "vo2max": 45,
-      "avg_pace_sec": 351,
-      "avg_pace": "5:51/km",
-      "race_pace": "5:22/km",
-      "avg_hr": 152,
-      "weekly_km": 16.3,
-      "run_component_sec": 2583,
-      "run_component": "43:03",
+      "avg_pace_sec": 358,
+      "avg_pace": "5:58/km",
+      "race_pace": "5:29/km",
+      "avg_hr": 151,
+      "weekly_km": 17.0,
+      "run_component_sec": 2635,
+      "run_component": "43:55",
       "station_component_sec": 2100,
       "station_component": "35:00"
     },
@@ -7168,19 +7258,19 @@
       },
       {
         "name": "Volume settimanale",
-        "current": 16.3,
+        "current": 17.0,
         "target": 40,
         "unit": "km/sett",
         "impact": "ogni +5km = -45\" sulle stazioni",
-        "pct": 21
+        "pct": 23
       },
       {
         "name": "Passo medio",
-        "current": "5:51/km",
+        "current": "5:58/km",
         "target": "5:10/km",
         "unit": "min/km",
         "impact": "-10\" passo = -1:20 sul running totale",
-        "pct": 63
+        "pct": 56
       }
     ],
     "november_projection": {
@@ -7193,6 +7283,6 @@
       "note": "Con piano Z2 costante + 40km/sett entro agosto + training stazioni da settembre"
     },
     "estimated_weeks_to_target": 32,
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-12-05"
   }
 }
