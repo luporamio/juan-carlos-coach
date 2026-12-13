@@ -1,7 +1,7 @@
 {
   "athlete": {
     "name": "Mattia Bonetti",
-    "total_activities": 591
+    "total_activities": 592
   },
   "goals": [
     {
@@ -22,15 +22,15 @@
       "partner": "Vittoria"
     }
   ],
-  "last_sync": "2026-12-12 21:40",
+  "last_sync": "2026-12-13 20:58",
   "stats": {
     "7d": {
       "total_km": 16.0,
       "run_sessions": 2,
       "all_sessions": 7,
       "avg_pace": 348,
-      "avg_hr": 112,
-      "total_elevation": 9850,
+      "avg_hr": 110,
+      "total_elevation": 15472,
       "best_pace": 339,
       "longest_run": 8.0,
       "days": 7
@@ -38,10 +38,10 @@
     "30d": {
       "total_km": 84.1,
       "run_sessions": 11,
-      "all_sessions": 26,
+      "all_sessions": 27,
       "avg_pace": 328,
       "avg_hr": 123,
-      "total_elevation": 10153,
+      "total_elevation": 15775,
       "best_pace": 330,
       "longest_run": 11.2,
       "days": 30
@@ -49,10 +49,10 @@
     "90d": {
       "total_km": 270.7,
       "run_sessions": 33,
-      "all_sessions": 59,
+      "all_sessions": 60,
       "avg_pace": 345,
       "avg_hr": 138,
-      "total_elevation": 11346,
+      "total_elevation": 16967,
       "best_pace": 319,
       "longest_run": 14.1,
       "days": 90
@@ -63,7 +63,7 @@
       "all_sessions": 297,
       "avg_pace": 360,
       "avg_hr": 141,
-      "total_elevation": 38252,
+      "total_elevation": 39359,
       "best_pace": 310,
       "longest_run": 21.1,
       "days": 365
@@ -71,13 +71,13 @@
     "all": {
       "total_km": 2734.9,
       "run_sessions": 360,
-      "all_sessions": 591,
+      "all_sessions": 592,
       "avg_pace": 357,
       "avg_hr": 142,
-      "total_elevation": 44599,
+      "total_elevation": 50221,
       "best_pace": 291,
       "longest_run": 21.1,
-      "days": 591
+      "days": 592
     }
   },
   "weekly_volume": [
@@ -4029,23 +4029,17 @@
   },
   "stats_by_type": {
     "7d": {
+      "AlpineSki": {
+        "sessions": 3,
+        "total_km": 181.8,
+        "total_time_min": 638,
+        "total_elevation": 15398
+      },
       "Run": {
         "sessions": 2,
         "total_km": 16.0,
         "total_time_min": 93,
         "total_elevation": 34
-      },
-      "AlpineSki": {
-        "sessions": 2,
-        "total_km": 110.9,
-        "total_time_min": 424,
-        "total_elevation": 9777
-      },
-      "Workout": {
-        "sessions": 1,
-        "total_km": 0.0,
-        "total_time_min": 83,
-        "total_elevation": 0
       },
       "WeightTraining": {
         "sessions": 1,
@@ -4079,6 +4073,12 @@
         "total_time_min": 233,
         "total_elevation": 0
       },
+      "AlpineSki": {
+        "sessions": 3,
+        "total_km": 181.8,
+        "total_time_min": 638,
+        "total_elevation": 15398
+      },
       "Yoga": {
         "sessions": 2,
         "total_km": 0.0,
@@ -4090,12 +4090,6 @@
         "total_km": 6.0,
         "total_time_min": 91,
         "total_elevation": 86
-      },
-      "AlpineSki": {
-        "sessions": 2,
-        "total_km": 110.9,
-        "total_time_min": 424,
-        "total_elevation": 9777
       }
     },
     "90d": {
@@ -4123,17 +4117,17 @@
         "total_time_min": 106,
         "total_elevation": 0
       },
+      "AlpineSki": {
+        "sessions": 3,
+        "total_km": 181.8,
+        "total_time_min": 638,
+        "total_elevation": 15398
+      },
       "Walk": {
         "sessions": 2,
         "total_km": 6.0,
         "total_time_min": 91,
         "total_elevation": 86
-      },
-      "AlpineSki": {
-        "sessions": 2,
-        "total_km": 110.9,
-        "total_time_min": 424,
-        "total_elevation": 9777
       },
       "Rowing": {
         "sessions": 1,
@@ -4175,9 +4169,9 @@
       },
       "AlpineSki": {
         "sessions": 6,
-        "total_km": 280.3,
-        "total_time_min": 1044,
-        "total_elevation": 24542
+        "total_km": 287.4,
+        "total_time_min": 1025,
+        "total_elevation": 25648
       },
       "Swim": {
         "sessions": 6,
@@ -4266,10 +4260,10 @@
         "total_elevation": 477
       },
       "AlpineSki": {
-        "sessions": 6,
-        "total_km": 280.3,
-        "total_time_min": 1044,
-        "total_elevation": 24542
+        "sessions": 7,
+        "total_km": 351.1,
+        "total_time_min": 1258,
+        "total_elevation": 30163
       },
       "StandUpPaddling": {
         "sessions": 5,
@@ -4292,6 +4286,20 @@
     }
   },
   "recent_activities": [
+    {
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T09:51",
+      "type": "AlpineSki",
+      "name": "Giornata di sci a cannone",
+      "distance_km": 70.83,
+      "duration_sec": 12824,
+      "pace": null,
+      "pace_sec": null,
+      "hr_avg": null,
+      "hr_max": null,
+      "elevation": 5621,
+      "suffer_score": null
+    },
     {
       "date": "2026-12-12",
       "datetime": "2026-12-12T09:59",
@@ -7077,20 +7085,6 @@
       "hr_max": 183,
       "elevation": 113,
       "suffer_score": 291.0
-    },
-    {
-      "date": "2026-04-07",
-      "datetime": "2026-04-07T13:18",
-      "type": "Run",
-      "name": "Afternoon Run",
-      "distance_km": 8.76,
-      "duration_sec": 3560,
-      "pace": "6:47/km",
-      "pace_sec": 407,
-      "hr_avg": 152,
-      "hr_max": 180,
-      "elevation": 83,
-      "suffer_score": 93.0
     }
   ],
   "current_week": [
@@ -7227,8 +7221,8 @@
       "day": "Sab",
       "day_num": 12,
       "month": "Dic",
-      "is_today": true,
-      "is_past": false,
+      "is_today": false,
+      "is_past": true,
       "activities": [
         {
           "date": "2026-12-12",
@@ -7253,11 +7247,26 @@
       "day": "Dom",
       "day_num": 13,
       "month": "Dic",
-      "is_today": false,
+      "is_today": true,
       "is_past": false,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
+      "activities": [
+        {
+          "date": "2026-12-13",
+          "datetime": "2026-12-13T09:51",
+          "type": "AlpineSki",
+          "name": "Giornata di sci a cannone",
+          "distance_km": 70.83,
+          "duration_sec": 12824,
+          "pace": null,
+          "pace_sec": null,
+          "hr_avg": null,
+          "hr_max": null,
+          "elevation": 5621,
+          "suffer_score": null
+        }
+      ],
+      "total_km": 70.8,
+      "session_count": 1
     }
   ],
   "health": {},
@@ -7276,7 +7285,7 @@
       "avg_pace": "5:56/km",
       "race_pace": "5:27/km",
       "avg_hr": 150,
-      "weekly_km": 19.0,
+      "weekly_km": 16.5,
       "run_component_sec": 2620,
       "run_component": "43:40",
       "station_component_sec": 2100,
@@ -7293,11 +7302,11 @@
       },
       {
         "name": "Volume settimanale",
-        "current": 19.0,
+        "current": 16.5,
         "target": 40,
         "unit": "km/sett",
         "impact": "ogni +5km = -45\" sulle stazioni",
-        "pct": 30
+        "pct": 22
       },
       {
         "name": "Passo medio",
@@ -7318,6 +7327,6 @@
       "note": "Con piano Z2 costante + 40km/sett entro agosto + training stazioni da settembre"
     },
     "estimated_weeks_to_target": 32,
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   }
 }
