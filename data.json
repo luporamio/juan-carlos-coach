@@ -22,26 +22,26 @@
       "partner": "Vittoria"
     }
   ],
-  "last_sync": "2026-12-13 20:58",
+  "last_sync": "2026-12-15 00:44",
   "stats": {
     "7d": {
-      "total_km": 16.0,
-      "run_sessions": 2,
-      "all_sessions": 7,
-      "avg_pace": 348,
-      "avg_hr": 110,
-      "total_elevation": 15472,
+      "total_km": 8.0,
+      "run_sessions": 1,
+      "all_sessions": 5,
+      "avg_pace": 339,
+      "avg_hr": 117,
+      "total_elevation": 15454,
       "best_pace": 339,
       "longest_run": 8.0,
       "days": 7
     },
     "30d": {
-      "total_km": 84.1,
-      "run_sessions": 11,
-      "all_sessions": 27,
-      "avg_pace": 328,
-      "avg_hr": 123,
-      "total_elevation": 15775,
+      "total_km": 76.1,
+      "run_sessions": 10,
+      "all_sessions": 25,
+      "avg_pace": 325,
+      "avg_hr": 121,
+      "total_elevation": 15747,
       "best_pace": 330,
       "longest_run": 11.2,
       "days": 30
@@ -60,10 +60,10 @@
     "365d": {
       "total_km": 1445.0,
       "run_sessions": 167,
-      "all_sessions": 297,
+      "all_sessions": 296,
       "avg_pace": 360,
       "avg_hr": 141,
-      "total_elevation": 39359,
+      "total_elevation": 32290,
       "best_pace": 310,
       "longest_run": 21.1,
       "days": 365
@@ -543,12 +543,6 @@
   "pace_trend": {
     "7d": [
       {
-        "date": "2026-12-07",
-        "pace_sec": 357,
-        "hr": 150,
-        "km": 8.0
-      },
-      {
         "date": "2026-12-09",
         "pace_sec": 339,
         "hr": 143,
@@ -556,12 +550,6 @@
       }
     ],
     "30d": [
-      {
-        "date": "2026-11-14",
-        "pace_sec": 355,
-        "hr": 156,
-        "km": 8.0
-      },
       {
         "date": "2026-11-15",
         "pace_sec": 355,
@@ -3993,15 +3981,15 @@
   "hr_zones": {
     "7d": {
       "z1": 0,
-      "z2": 50,
-      "z3": 50,
+      "z2": 100,
+      "z3": 0,
       "z4": 0,
       "z5": 0
     },
     "30d": {
-      "z1": 9,
-      "z2": 18,
-      "z3": 73,
+      "z1": 10,
+      "z2": 20,
+      "z3": 70,
       "z4": 0,
       "z5": 0
     },
@@ -4036,16 +4024,10 @@
         "total_elevation": 15398
       },
       "Run": {
-        "sessions": 2,
-        "total_km": 16.0,
-        "total_time_min": 93,
-        "total_elevation": 34
-      },
-      "WeightTraining": {
         "sessions": 1,
-        "total_km": 0.0,
-        "total_time_min": 0,
-        "total_elevation": 0
+        "total_km": 8.0,
+        "total_time_min": 45,
+        "total_elevation": 16
       },
       "Walk": {
         "sessions": 1,
@@ -4056,15 +4038,15 @@
     },
     "30d": {
       "Run": {
-        "sessions": 11,
-        "total_km": 84.1,
-        "total_time_min": 500,
-        "total_elevation": 290
+        "sessions": 10,
+        "total_km": 76.1,
+        "total_time_min": 453,
+        "total_elevation": 262
       },
       "WeightTraining": {
-        "sessions": 6,
+        "sessions": 5,
         "total_km": 0.0,
-        "total_time_min": 327,
+        "total_time_min": 247,
         "total_elevation": 0
       },
       "Workout": {
@@ -4167,17 +4149,17 @@
         "total_time_min": 441,
         "total_elevation": 24
       },
-      "AlpineSki": {
-        "sessions": 6,
-        "total_km": 287.4,
-        "total_time_min": 1025,
-        "total_elevation": 25648
-      },
       "Swim": {
         "sessions": 6,
         "total_km": 1.1,
         "total_time_min": 130,
         "total_elevation": 0
+      },
+      "AlpineSki": {
+        "sessions": 5,
+        "total_km": 218.5,
+        "total_time_min": 770,
+        "total_elevation": 18580
       },
       "Ride": {
         "sessions": 5,
@@ -7089,184 +7071,81 @@
   ],
   "current_week": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "day": "Lun",
-      "day_num": 7,
+      "day_num": 14,
       "month": "Dic",
       "is_today": false,
       "is_past": true,
-      "activities": [
-        {
-          "date": "2026-12-07",
-          "datetime": "2026-12-07T00:35",
-          "type": "WeightTraining",
-          "name": "Allenamento con i pesi notturno",
-          "distance_km": 0.0,
-          "duration_sec": 17,
-          "pace": null,
-          "pace_sec": null,
-          "hr_avg": 49,
-          "hr_max": 54,
-          "elevation": 0,
-          "suffer_score": 0.0
-        },
-        {
-          "date": "2026-12-07",
-          "datetime": "2026-12-07T12:39",
-          "type": "Run",
-          "name": "Corsa dell'ora di pranzo",
-          "distance_km": 8.02,
-          "duration_sec": 2865,
-          "pace": "5:57/km",
-          "pace_sec": 357,
-          "hr_avg": 150,
-          "hr_max": 166,
-          "elevation": 18,
-          "suffer_score": 80.0
-        }
-      ],
-      "total_km": 8.0,
-      "session_count": 2
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "day": "Mar",
-      "day_num": 8,
-      "month": "Dic",
-      "is_today": false,
-      "is_past": true,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
-    },
-    {
-      "date": "2026-12-09",
-      "day": "Mer",
-      "day_num": 9,
-      "month": "Dic",
-      "is_today": false,
-      "is_past": true,
-      "activities": [
-        {
-          "date": "2026-12-09",
-          "datetime": "2026-12-09T13:52",
-          "type": "Run",
-          "name": "Corsa pomeridiana",
-          "distance_km": 8.01,
-          "duration_sec": 2714,
-          "pace": "5:39/km",
-          "pace_sec": 339,
-          "hr_avg": 143,
-          "hr_max": 175,
-          "elevation": 16,
-          "suffer_score": 84.0
-        },
-        {
-          "date": "2026-12-09",
-          "datetime": "2026-12-09T18:15",
-          "type": "Walk",
-          "name": "Camminata serale",
-          "distance_km": 3.0,
-          "duration_sec": 3612,
-          "pace": null,
-          "pace_sec": null,
-          "hr_avg": 106,
-          "hr_max": 133,
-          "elevation": 39,
-          "suffer_score": 10.0
-        }
-      ],
-      "total_km": 11.0,
-      "session_count": 2
-    },
-    {
-      "date": "2026-12-10",
-      "day": "Gio",
-      "day_num": 10,
-      "month": "Dic",
-      "is_today": false,
-      "is_past": true,
-      "activities": [],
-      "total_km": 0,
-      "session_count": 0
-    },
-    {
-      "date": "2026-12-11",
-      "day": "Ven",
-      "day_num": 11,
-      "month": "Dic",
-      "is_today": false,
-      "is_past": true,
-      "activities": [
-        {
-          "date": "2026-12-11",
-          "datetime": "2026-12-11T10:55",
-          "type": "AlpineSki",
-          "name": "Sessione di sci alpino mattutina",
-          "distance_km": 48.75,
-          "duration_sec": 11128,
-          "pace": null,
-          "pace_sec": null,
-          "hr_avg": 103,
-          "hr_max": 154,
-          "elevation": 4528,
-          "suffer_score": 36.0
-        }
-      ],
-      "total_km": 48.8,
-      "session_count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "day": "Sab",
-      "day_num": 12,
-      "month": "Dic",
-      "is_today": false,
-      "is_past": true,
-      "activities": [
-        {
-          "date": "2026-12-12",
-          "datetime": "2026-12-12T09:59",
-          "type": "AlpineSki",
-          "name": "Sciata del sabato",
-          "distance_km": 62.19,
-          "duration_sec": 14327,
-          "pace": null,
-          "pace_sec": null,
-          "hr_avg": null,
-          "hr_max": null,
-          "elevation": 5249,
-          "suffer_score": null
-        }
-      ],
-      "total_km": 62.2,
-      "session_count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "day": "Dom",
-      "day_num": 13,
+      "day_num": 15,
       "month": "Dic",
       "is_today": true,
       "is_past": false,
-      "activities": [
-        {
-          "date": "2026-12-13",
-          "datetime": "2026-12-13T09:51",
-          "type": "AlpineSki",
-          "name": "Giornata di sci a cannone",
-          "distance_km": 70.83,
-          "duration_sec": 12824,
-          "pace": null,
-          "pace_sec": null,
-          "hr_avg": null,
-          "hr_max": null,
-          "elevation": 5621,
-          "suffer_score": null
-        }
-      ],
-      "total_km": 70.8,
-      "session_count": 1
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "day": "Mer",
+      "day_num": 16,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": false,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Gio",
+      "day_num": 17,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": false,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Ven",
+      "day_num": 18,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": false,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "day": "Sab",
+      "day_num": 19,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": false,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "day": "Dom",
+      "day_num": 20,
+      "month": "Dic",
+      "is_today": false,
+      "is_past": false,
+      "activities": [],
+      "total_km": 0,
+      "session_count": 0
     }
   ],
   "health": {},
@@ -7284,8 +7163,8 @@
       "avg_pace_sec": 356,
       "avg_pace": "5:56/km",
       "race_pace": "5:27/km",
-      "avg_hr": 150,
-      "weekly_km": 16.5,
+      "avg_hr": 149,
+      "weekly_km": 14.7,
       "run_component_sec": 2620,
       "run_component": "43:40",
       "station_component_sec": 2100,
@@ -7302,11 +7181,11 @@
       },
       {
         "name": "Volume settimanale",
-        "current": 16.5,
+        "current": 14.7,
         "target": 40,
         "unit": "km/sett",
         "impact": "ogni +5km = -45\" sulle stazioni",
-        "pct": 22
+        "pct": 16
       },
       {
         "name": "Passo medio",
@@ -7327,6 +7206,6 @@
       "note": "Con piano Z2 costante + 40km/sett entro agosto + training stazioni da settembre"
     },
     "estimated_weeks_to_target": 32,
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-15"
   }
 }
