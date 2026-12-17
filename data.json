@@ -22,15 +22,15 @@
       "partner": "Vittoria"
     }
   ],
-  "last_sync": "2026-12-16 16:45",
+  "last_sync": "2026-12-17 12:29",
   "stats": {
     "7d": {
       "total_km": 8.0,
       "run_sessions": 1,
-      "all_sessions": 5,
+      "all_sessions": 4,
       "avg_pace": 330,
-      "avg_hr": 119,
-      "total_elevation": 15451,
+      "avg_hr": 126,
+      "total_elevation": 15412,
       "best_pace": 330,
       "longest_run": 8.0,
       "days": 7
@@ -47,12 +47,12 @@
       "days": 30
     },
     "90d": {
-      "total_km": 278.7,
-      "run_sessions": 34,
-      "all_sessions": 61,
-      "avg_pace": 344,
+      "total_km": 270.7,
+      "run_sessions": 33,
+      "all_sessions": 60,
+      "avg_pace": 345,
       "avg_hr": 138,
-      "total_elevation": 16980,
+      "total_elevation": 16955,
       "best_pace": 319,
       "longest_run": 14.1,
       "days": 90
@@ -606,12 +606,6 @@
       }
     ],
     "90d": [
-      {
-        "date": "2026-09-17",
-        "pace_sec": 324,
-        "hr": 169,
-        "km": 8.0
-      },
       {
         "date": "2026-09-20",
         "pace_sec": 373,
@@ -4008,8 +4002,8 @@
     "90d": {
       "z1": 3,
       "z2": 10,
-      "z3": 71,
-      "z4": 16,
+      "z3": 73,
+      "z4": 13,
       "z5": 0
     },
     "365d": {
@@ -4034,12 +4028,6 @@
         "total_km": 181.8,
         "total_time_min": 638,
         "total_elevation": 15398
-      },
-      "Walk": {
-        "sessions": 1,
-        "total_km": 3.0,
-        "total_time_min": 60,
-        "total_elevation": 39
       },
       "Run": {
         "sessions": 1,
@@ -4088,10 +4076,10 @@
     },
     "90d": {
       "Run": {
-        "sessions": 34,
-        "total_km": 278.7,
-        "total_time_min": 1642,
-        "total_elevation": 1494
+        "sessions": 33,
+        "total_km": 270.7,
+        "total_time_min": 1599,
+        "total_elevation": 1469
       },
       "Workout": {
         "sessions": 10,
@@ -7124,8 +7112,8 @@
       "day": "Mer",
       "day_num": 16,
       "month": "Dic",
-      "is_today": true,
-      "is_past": false,
+      "is_today": false,
+      "is_past": true,
       "activities": [],
       "total_km": 0,
       "session_count": 0
@@ -7135,7 +7123,7 @@
       "day": "Gio",
       "day_num": 17,
       "month": "Dic",
-      "is_today": false,
+      "is_today": true,
       "is_past": false,
       "activities": [],
       "total_km": 0,
@@ -7233,6 +7221,6 @@
       "note": "Con piano Z2 costante + 40km/sett entro agosto + training stazioni da settembre"
     },
     "estimated_weeks_to_target": 32,
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
   }
 }
