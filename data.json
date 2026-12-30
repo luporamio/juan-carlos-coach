@@ -22,26 +22,26 @@
       "partner": "Vittoria"
     }
   ],
-  "last_sync": "2026-12-29 14:38",
+  "last_sync": "2026-12-30 13:44",
   "stats": {
     "7d": {
-      "total_km": 36.1,
-      "run_sessions": 5,
-      "all_sessions": 8,
-      "avg_pace": 380,
-      "avg_hr": 140,
-      "total_elevation": 97,
+      "total_km": 28.1,
+      "run_sessions": 4,
+      "all_sessions": 7,
+      "avg_pace": 386,
+      "avg_hr": 138,
+      "total_elevation": 81,
       "best_pace": 351,
       "longest_run": 8.2,
       "days": 7
     },
     "30d": {
-      "total_km": 122.1,
-      "run_sessions": 15,
-      "all_sessions": 28,
-      "avg_pace": 362,
-      "avg_hr": 133,
-      "total_elevation": 15746,
+      "total_km": 113.8,
+      "run_sessions": 14,
+      "all_sessions": 27,
+      "avg_pace": 364,
+      "avg_hr": 132,
+      "total_elevation": 15704,
       "best_pace": 330,
       "longest_run": 11.2,
       "days": 30
@@ -49,7 +49,7 @@
     "90d": {
       "total_km": 284.4,
       "run_sessions": 35,
-      "all_sessions": 66,
+      "all_sessions": 65,
       "avg_pace": 349,
       "avg_hr": 137,
       "total_elevation": 16718,
@@ -543,12 +543,6 @@
   "pace_trend": {
     "7d": [
       {
-        "date": "2026-12-22",
-        "pace_sec": 357,
-        "hr": 152,
-        "km": 8.0
-      },
-      {
         "date": "2026-12-23",
         "pace_sec": 355,
         "hr": 154,
@@ -574,12 +568,6 @@
       }
     ],
     "30d": [
-      {
-        "date": "2026-11-30",
-        "pace_sec": 342,
-        "hr": 160,
-        "km": 8.3
-      },
       {
         "date": "2026-12-01",
         "pace_sec": 330,
@@ -4125,15 +4113,15 @@
   "hr_zones": {
     "7d": {
       "z1": 0,
-      "z2": 40,
-      "z3": 60,
+      "z2": 50,
+      "z3": 50,
       "z4": 0,
       "z5": 0
     },
     "30d": {
       "z1": 0,
-      "z2": 33,
-      "z3": 67,
+      "z2": 36,
+      "z3": 64,
       "z4": 0,
       "z5": 0
     },
@@ -4162,10 +4150,10 @@
   "stats_by_type": {
     "7d": {
       "Run": {
-        "sessions": 5,
-        "total_km": 36.1,
-        "total_time_min": 227,
-        "total_elevation": 82
+        "sessions": 4,
+        "total_km": 28.1,
+        "total_time_min": 180,
+        "total_elevation": 66
       },
       "WeightTraining": {
         "sessions": 2,
@@ -4182,10 +4170,10 @@
     },
     "30d": {
       "Run": {
-        "sessions": 15,
-        "total_km": 122.1,
-        "total_time_min": 740,
-        "total_elevation": 293
+        "sessions": 14,
+        "total_km": 113.8,
+        "total_time_min": 693,
+        "total_elevation": 251
       },
       "WeightTraining": {
         "sessions": 6,
@@ -4232,9 +4220,9 @@
         "total_elevation": 0
       },
       "Workout": {
-        "sessions": 9,
+        "sessions": 8,
         "total_km": 0.1,
-        "total_time_min": 337,
+        "total_time_min": 312,
         "total_elevation": 0
       },
       "Yoga": {
@@ -7245,8 +7233,8 @@
       "day": "Mar",
       "day_num": 29,
       "month": "Dic",
-      "is_today": true,
-      "is_past": false,
+      "is_today": false,
+      "is_past": true,
       "activities": [
         {
           "date": "2026-12-29",
@@ -7271,7 +7259,7 @@
       "day": "Mer",
       "day_num": 30,
       "month": "Dic",
-      "is_today": false,
+      "is_today": true,
       "is_past": false,
       "activities": [],
       "total_km": 0,
@@ -7324,25 +7312,25 @@
   ],
   "health": {},
   "hyrox_predictor": {
-    "estimated_time_sec": 4989,
-    "estimated_time": "1:23:09",
+    "estimated_time_sec": 5021,
+    "estimated_time": "1:23:41",
     "target_time": "1:10:00",
     "target_time_sec": 4200,
-    "gap_sec": 789,
-    "gap_formatted": "13:09",
+    "gap_sec": 821,
+    "gap_formatted": "13:41",
     "gap_sign": "+",
-    "progress_to_target_pct": 12,
+    "progress_to_target_pct": 9,
     "inputs": {
       "vo2max": 45,
-      "avg_pace_sec": 362,
-      "avg_pace": "6:02/km",
-      "race_pace": "5:33/km",
-      "avg_hr": 147,
-      "weekly_km": 28.4,
-      "run_component_sec": 2664,
-      "run_component": "44:24",
-      "station_component_sec": 2024,
-      "station_component": "33:44"
+      "avg_pace_sec": 364,
+      "avg_pace": "6:04/km",
+      "race_pace": "5:34/km",
+      "avg_hr": 146,
+      "weekly_km": 26.4,
+      "run_component_sec": 2679,
+      "run_component": "44:39",
+      "station_component_sec": 2042,
+      "station_component": "34:02"
     },
     "levers": [
       {
@@ -7355,31 +7343,31 @@
       },
       {
         "name": "Volume settimanale",
-        "current": 28.4,
+        "current": 26.4,
         "target": 40,
         "unit": "km/sett",
         "impact": "ogni +5km = -45\" sulle stazioni",
-        "pct": 61
+        "pct": 55
       },
       {
         "name": "Passo medio",
-        "current": "6:02/km",
+        "current": "6:04/km",
         "target": "5:10/km",
         "unit": "min/km",
         "impact": "-10\" passo = -1:20 sul running totale",
-        "pct": 53
+        "pct": 51
       }
     ],
     "november_projection": {
-      "estimated_time_sec": 4364,
-      "estimated_time": "1:12:44",
+      "estimated_time_sec": 4379,
+      "estimated_time": "1:12:59",
       "vo2max": 49.0,
       "weekly_km": 40.0,
-      "gap_to_target_sec": 164,
-      "gap_to_target": "2:44",
+      "gap_to_target_sec": 179,
+      "gap_to_target": "2:59",
       "note": "Con piano Z2 costante + 40km/sett entro agosto + training stazioni da settembre"
     },
     "estimated_weeks_to_target": 32,
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   }
 }
